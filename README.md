@@ -16,11 +16,11 @@
 
 <table>
   <tr>
-    <td align="center">&nbsp;&nbsp;&nbsp;&nbsp;<img src="logos/logo-judgekeeper.svg" width="18" height="18" align="absmiddle" alt="">&nbsp; <b>judgekeeper</b>&nbsp;&nbsp;&nbsp;&nbsp;<br><a href="https://github.com/judgekeeper/judgekeeper">code</a> &nbsp;·&nbsp; <a href="https://www.judgekeeper.com">site</a> &nbsp;·&nbsp; <a href="https://pypi.org/project/judgekeeper/">PyPI</a></td>
-    <td align="center">&nbsp;&nbsp;&nbsp;&nbsp;<img src="logos/logo-vidavue.svg" width="18" height="18" align="absmiddle" alt="">&nbsp; <b>VidaVue</b>&nbsp;&nbsp;&nbsp;&nbsp;<br><a href="https://vidavue-production.up.railway.app">demo</a></td>
-    <td align="center">&nbsp;&nbsp;&nbsp;&nbsp;<img src="logos/logo-praxis.svg" width="18" height="18" align="absmiddle" alt="">&nbsp; <b>Praxis</b>&nbsp;&nbsp;&nbsp;&nbsp;<br><a href="https://github.com/Sathvik609/Praxis">code</a> &nbsp;·&nbsp; <a href="https://praxis-production-e334.up.railway.app">app</a></td>
-    <td align="center">&nbsp;&nbsp;&nbsp;&nbsp;<img src="logos/logo-hawkai.svg" width="18" height="18" align="absmiddle" alt="">&nbsp; <b>HawkAI</b>&nbsp;&nbsp;&nbsp;&nbsp;<br><a href="https://github.com/Sathvik609/HawkAI">code</a></td>
-    <td align="center">&nbsp;&nbsp;&nbsp;&nbsp;<img src="logos/logo-youre-hired.svg" width="18" height="18" align="absmiddle" alt="">&nbsp; <b>You&#x27;re Hired?</b>&nbsp;&nbsp;&nbsp;&nbsp;<br><a href="https://youre-hired-production.up.railway.app">play</a></td>
+    <td align="center">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<img src="logos/logo-judgekeeper.svg" width="18" height="18" align="absmiddle" alt="">&nbsp; <b>judgekeeper</b>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<br><a href="https://github.com/judgekeeper/judgekeeper">code</a> &nbsp;·&nbsp; <a href="https://www.judgekeeper.com">site</a> &nbsp;·&nbsp; <a href="https://pypi.org/project/judgekeeper/">PyPI</a></td>
+    <td align="center">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<img src="logos/logo-vidavue.svg" width="18" height="18" align="absmiddle" alt="">&nbsp; <b>VidaVue</b>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<br><a href="https://vidavue-production.up.railway.app">demo</a></td>
+    <td align="center">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<img src="logos/logo-praxis.svg" width="18" height="18" align="absmiddle" alt="">&nbsp; <b>Praxis</b>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<br><a href="https://github.com/Sathvik609/Praxis">code</a> &nbsp;·&nbsp; <a href="https://praxis-production-e334.up.railway.app">app</a></td>
+    <td align="center">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<img src="logos/logo-hawkai.svg" width="18" height="18" align="absmiddle" alt="">&nbsp; <b>HawkAI</b>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<br><a href="https://github.com/Sathvik609/HawkAI">code</a></td>
+    <td align="center">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<img src="logos/logo-youre-hired.svg" width="18" height="18" align="absmiddle" alt="">&nbsp; <b>You&#x27;re Hired?</b>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<br><a href="https://youre-hired-production.up.railway.app">play</a></td>
   </tr>
 </table>
 

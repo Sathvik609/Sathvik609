@@ -27,7 +27,7 @@
 ## What I work with
 
 <table>
-  <tr><td><b>Agents</b>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</td><td>Claude API, OpenAI API, Strands Agents SDK, MCP, tool calling, RAG, guardrails&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</td></tr>
+  <tr><td><b>Agents</b></td><td>Claude API, OpenAI API, Strands Agents SDK, MCP, tool calling, RAG, guardrails&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</td></tr>
   <tr><td><b>Orchestration</b></td><td>Agentic loops, multi-agent orchestration, Claude Code</td></tr>
   <tr><td><b>Evals</b></td><td>LLM-as-a-judge, agent evals, DeepEval, TPR · TNR · kappa, A/B testing</td></tr>
   <tr><td><b>Frontend</b></td><td>TypeScript, React, Tailwind, Three.js</td></tr>

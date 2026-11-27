@@ -11,7 +11,7 @@
   <a href="https://vidavue-production.up.railway.app"><img src="assets/card-vidavue.svg" width="49.6%" alt="VidaVue: Tracks posture, eye gaze, blinks, facial expression and breaks by webcam, and an AI agent coaches you."></a>
   <a href="https://github.com/Sathvik609/Praxis"><img src="assets/card-praxis.svg" width="49.6%" alt="Praxis: Helps patients do their shoulder, arm and hand exercises at home, with an AI agent coaching by webcam."></a><br>
   <a href="https://github.com/Sathvik609/HawkAI"><img src="assets/card-hawkai.svg" width="49.6%" alt="HawkAI: An AI search tool that teaches sociology concepts through essays written by past students."></a>
-  <a href="https://youre-hired-production.up.railway.app"><img src="assets/card-youre-hired.svg" width="49.6%" alt="You&#x27;re Hired?: A 2-player game: one player interviews the other, who has 5 questions to guess their secret job."></a>
+  <a href="https://youre-hired-production.up.railway.app"><img src="assets/card-youre-hired.svg" width="49.6%" alt="You&#x27;re Hired: A 2-player game: one player interviews the other, who has 5 questions to guess their secret job."></a>
 </p>
 
 <table>
@@ -20,7 +20,7 @@
     <td align="center">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<img src="logos/logo-vidavue.svg" width="18" height="18" align="absmiddle" alt="">&nbsp; <b>VidaVue</b>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<br><a href="https://vidavue-production.up.railway.app">demo</a></td>
     <td align="center">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<img src="logos/logo-praxis.svg" width="18" height="18" align="absmiddle" alt="">&nbsp; <b>Praxis</b>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<br><a href="https://github.com/Sathvik609/Praxis">code</a> &nbsp;·&nbsp; <a href="https://praxis-production-e334.up.railway.app">app</a></td>
     <td align="center">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<img src="logos/logo-hawkai.svg" width="18" height="18" align="absmiddle" alt="">&nbsp; <b>HawkAI</b>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<br><a href="https://github.com/Sathvik609/HawkAI">code</a></td>
-    <td align="center">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<img src="logos/logo-youre-hired.svg" width="18" height="18" align="absmiddle" alt="">&nbsp; <b>You&#x27;re Hired?</b>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<br><a href="https://youre-hired-production.up.railway.app">play</a></td>
+    <td align="center">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<img src="logos/logo-youre-hired.svg" width="18" height="18" align="absmiddle" alt="">&nbsp; <b>You&#x27;re Hired</b>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<br><a href="https://youre-hired-production.up.railway.app">play</a></td>
   </tr>
 </table>
 

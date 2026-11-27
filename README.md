@@ -1,29 +1,33 @@
 <img src="assets/banner.svg" width="100%" alt="Sathvik Thota. Full-stack engineer who builds AI agents and the evals that check them.">
 
-<a href="https://portfolio-production-d84a.up.railway.app/">Portfolio</a> · <a href="https://www.linkedin.com/in/sathvik-thota-057470347/">LinkedIn</a> · <a href="mailto:sathvikthota72@gmail.com">Email</a> · <a href="https://www.judgekeeper.com">judgekeeper.com</a>
+<p align="center"><a href="https://portfolio-production-d84a.up.railway.app/"><img src="assets/link-globe.svg" width="15" height="15" alt=""> Portfolio</a> &nbsp;&nbsp; <a href="https://www.linkedin.com/in/sathvik-thota-057470347/"><img src="assets/link-linkedin.svg" width="15" height="15" alt=""> LinkedIn</a> &nbsp;&nbsp; <a href="mailto:sathvikthota72@gmail.com"><img src="assets/link-mail.svg" width="15" height="15" alt=""> Email</a> &nbsp;&nbsp; <a href="https://www.judgekeeper.com"><img src="assets/link-judgekeeper.svg" width="15" height="15" alt=""> judgekeeper.com</a></p>
 
-I build AI agents, and the evals that show whether they work. Most of my projects pair the two: an agent that does the job, and a check that uses human judgment to tell if it did it right.
+<p align="center">I build AI agents and test them against human judgment, so you know if they actually did the job.</p>
 
 ## Projects
 
 <p>
-  <a href="https://github.com/judgekeeper/judgekeeper"><img src="assets/card-judgekeeper.svg" width="100%" alt="judgekeeper: Checks AI agents and chatbots, and the LLM-as-a-judge that grades them, with a team&#x27;s own human labels."></a><br>
-  <a href="https://vidavue-production.up.railway.app"><img src="assets/card-vidavue.svg" width="49.6%" alt="VidaVue: Webcam app that tracks posture, gaze and breaks, and stores only per-minute numbers, never video. A Claude agent coaches."></a>
-  <a href="https://github.com/Sathvik609/Praxis"><img src="assets/card-praxis.svg" width="49.6%" alt="Praxis: Home-rehab coach: a Claude agent watches each exercise by webcam and coaches inside the therapist&#x27;s prescription."></a><br>
-  <a href="https://github.com/Sathvik609/HawkAI"><img src="assets/card-hawkai.svg" width="49.6%" alt="HawkAI: RAG that helps sociology students learn a concept through essays written by past students in the course."></a>
-  <a href="https://youre-hired-production.up.railway.app"><img src="assets/card-youre-hired.svg" width="49.6%" alt="You&#x27;re Hired?: 2-player game: one player interviews the other, who must guess their secret job within 5 questions."></a>
+  <a href="https://www.judgekeeper.com"><img src="assets/card-judgekeeper.svg" width="100%" alt="judgekeeper: Checks AI agents and chatbots, plus the LLM-as-a-judge or agent-as-a-judge grading them, with a team&#x27;s own human labels."></a><br>
+  <a href="https://vidavue-production.up.railway.app"><img src="assets/card-vidavue.svg" width="49.6%" alt="VidaVue: Tracks posture, eye gaze, blinks, facial expression and breaks by webcam, and an AI agent coaches you."></a>
+  <a href="https://github.com/Sathvik609/Praxis"><img src="assets/card-praxis.svg" width="49.6%" alt="Praxis: Helps patients do their shoulder, arm and hand exercises at home, with an AI agent coaching by webcam."></a><br>
+  <a href="https://github.com/Sathvik609/HawkAI"><img src="assets/card-hawkai.svg" width="49.6%" alt="HawkAI: An AI search tool that teaches sociology concepts through essays written by past students."></a>
+  <a href="https://youre-hired-production.up.railway.app"><img src="assets/card-youre-hired.svg" width="49.6%" alt="You&#x27;re Hired?: A 2-player game: one player interviews the other, who has 5 questions to guess their secret job."></a>
 </p>
 
-<b>judgekeeper</b> <a href="https://github.com/judgekeeper/judgekeeper">code</a> · <a href="https://www.judgekeeper.com">site</a> · <a href="https://pypi.org/project/judgekeeper/">PyPI</a> &nbsp;·&nbsp; <b>VidaVue</b> <a href="https://vidavue-production.up.railway.app">demo</a> &nbsp;·&nbsp; <b>Praxis</b> <a href="https://github.com/Sathvik609/Praxis">code</a> · <a href="https://praxis-production-e334.up.railway.app">app</a> &nbsp;·&nbsp; <b>HawkAI</b> <a href="https://github.com/Sathvik609/HawkAI">code</a> &nbsp;·&nbsp; <b>You&#x27;re Hired?</b> <a href="https://youre-hired-production.up.railway.app">play</a>
+<p align="center"><img src="logos/logo-judgekeeper.svg" width="15" height="15" alt="">&nbsp;<b>judgekeeper</b>&nbsp;<a href="https://github.com/judgekeeper/judgekeeper">code</a>&nbsp;·&nbsp;<a href="https://www.judgekeeper.com">site</a>&nbsp;·&nbsp;<a href="https://pypi.org/project/judgekeeper/">PyPI</a> &nbsp;&nbsp;&nbsp; <img src="logos/logo-vidavue.svg" width="15" height="15" alt="">&nbsp;<b>VidaVue</b>&nbsp;<a href="https://vidavue-production.up.railway.app">demo</a> &nbsp;&nbsp;&nbsp; <img src="logos/logo-praxis.svg" width="15" height="15" alt="">&nbsp;<b>Praxis</b>&nbsp;<a href="https://github.com/Sathvik609/Praxis">code</a>&nbsp;·&nbsp;<a href="https://praxis-production-e334.up.railway.app">app</a><br>
+<img src="logos/logo-hawkai.svg" width="15" height="15" alt="">&nbsp;<b>HawkAI</b>&nbsp;<a href="https://github.com/Sathvik609/HawkAI">code</a> &nbsp;&nbsp;&nbsp; <img src="logos/logo-youre-hired.svg" width="15" height="15" alt="">&nbsp;<b>You&#x27;re&nbsp;Hired?</b>&nbsp;<a href="https://youre-hired-production.up.railway.app">play</a></p>
 
 ## What I work with
 
-<b>Agents</b> &nbsp; Claude API, OpenAI API, tool calling, multi-agent, MCP, RAG, guardrails<br>
-<b>Evals</b> &nbsp; LLM-as-a-judge, agent evals, DeepEval, TPR · TNR · kappa, A/B testing<br>
-<b>Build</b> &nbsp; Python, TypeScript, React, Node.js, FastAPI, PostgreSQL, WebSockets<br>
-<b>Vision</b> &nbsp; OpenCV, MediaPipe, NumPy<br>
-<b>Ship</b> &nbsp; GitHub Actions, pytest, Docker, Railway, AWS, OAuth 2.1
+<table>
+  <tr><td><b>Agents</b></td><td>Claude API, OpenAI API, Strands Agents SDK, MCP, tool calling, multi-agent, RAG, guardrails</td></tr>
+  <tr><td><b>Evals</b></td><td>LLM-as-a-judge, agent evals, DeepEval, TPR · TNR · kappa, A/B testing</td></tr>
+  <tr><td><b>Frontend</b></td><td>TypeScript, React, Tailwind, Three.js</td></tr>
+  <tr><td><b>Backend</b></td><td>Python, Node.js, FastAPI, PostgreSQL, WebSockets</td></tr>
+  <tr><td><b>Vision &amp; ML</b></td><td>OpenCV, MediaPipe, TensorFlow, scikit-learn</td></tr>
+  <tr><td><b>Shipping</b></td><td>Claude Code, GitHub Actions, Docker, Railway, AWS</td></tr>
+</table>
 
 ## Now
 
-M.S. in Computer Science at UNCW, graduating December 2026. Before that, AI & Software Engineering Intern at SafeSide Prevention, building learner-facing AI agents on Claude.
+Finishing my M.S. in Computer Science at UNCW in December 2026. In summer 2026, I was an AI & Software Engineering Intern at SafeSide Prevention.

@@ -1,8 +1,39 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 130" width="900" height="130" role="img" aria-label="judgekeeper: Checks AI agents and chatbots, and the LLM-as-a-judge that grades them, with a team&#x27;s own human labels.">
-<rect x="0.5" y="0.5" width="899" height="123" rx="6" fill="#000000" stroke="#30363d"/>
-<text x="24" y="40" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI','Noto Sans',Helvetica,Arial,sans-serif" font-size="21" font-weight="600" fill="#f0f6fc" text-anchor="start">judgekeeper</text>
-<text x="876" y="40" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI','Noto Sans',Helvetica,Arial,sans-serif" font-size="13" font-weight="400" fill="#8b949e" text-anchor="end">Open source · on PyPI</text>
-<text x="24" y="70" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI','Noto Sans',Helvetica,Arial,sans-serif" font-size="15.5" font-weight="400" fill="#c9d1d9" text-anchor="start">Checks AI agents and chatbots, and the LLM-as-a-judge that grades them, with a team&#x27;s own human labels.</text>
-<text x="24" y="103" font-family="ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,'Liberation Mono',monospace" font-size="14.5" font-weight="600" fill="#f0f6fc" text-anchor="start">352 merged PRs · 9 releases · 4,500+ tests</text>
-<text x="876" y="103" font-family="ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,'Liberation Mono',monospace" font-size="13" font-weight="400" fill="#8b949e" text-anchor="end">Python · Agent evals · LLM-as-a-judge</text>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 196" width="900" height="196" role="img" aria-label="judgekeeper: Checks AI agents and chatbots, plus the LLM-as-a-judge or agent-as-a-judge grading them, with a team&#x27;s own human labels.">
+<style>
+.f{opacity:0;animation:f .8s cubic-bezier(.2,.7,.2,1) forwards}
+@keyframes f{from{opacity:0;transform:translateY(8px)}to{opacity:1;transform:none}}
+.d{stroke-dasharray:1;stroke-dashoffset:1;animation:d 1.4s cubic-bezier(.6,0,.2,1) forwards}
+@keyframes d{to{stroke-dashoffset:0}}
+.s{opacity:0;animation:s 6s ease-in-out 2.4s infinite}
+@keyframes s{0%{opacity:0}40%{opacity:.55}100%{opacity:0}}
+.p{animation:p linear infinite}
+@keyframes p{from{transform:translateY(0)}to{transform:translateY(-190px)}}
+@media (prefers-reduced-motion:reduce){.f,.d,.s{animation:none;opacity:1;stroke-dashoffset:0}.s{opacity:0}}
+</style>
+<rect x="0.5" y="0.5" width="899" height="189" rx="8" fill="#000000" stroke="#30363d"/>
+<path d="M6 0.5 H894" pathLength="1" stroke="#f0f6fc" stroke-width="1" fill="none" class="d" style="animation-duration:1.6s;opacity:.5"/>
+<g class="f" style="animation-delay:0.00s"><svg x="24" y="24" width="52" height="52" viewBox="0 0 64 72">
+  
+  
+  <path d="M32 3 L5 12 V34 C5 51 17 63 32 69 Z" fill="#1E293B"/>
+  <path d="M32 3 L59 12 V34 C59 51 47 63 32 69 Z" fill="#10B981"/>
+  
+  <path d="M18 36 L28 46 L47 25" fill="none" stroke="#FFFFFF" stroke-width="6"
+        stroke-linecap="round" stroke-linejoin="round"/>
+</svg></g>
+<text x="92" y="46" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI','Noto Sans',Helvetica,Arial,sans-serif" font-size="21" font-weight="600" fill="#f0f6fc" text-anchor="start" class="f" style="animation-delay:0.10s">judgekeeper</text>
+<text x="876" y="46" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI','Noto Sans',Helvetica,Arial,sans-serif" font-size="13" font-weight="400" fill="#8b949e" text-anchor="end" class="f" style="animation-delay:0.20s">Open source · judgekeeper.com</text>
+<text x="92" y="72" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI','Noto Sans',Helvetica,Arial,sans-serif" font-size="15.5" font-weight="400" fill="#c9d1d9" text-anchor="start" class="f" style="animation-delay:0.25s">Checks AI agents and chatbots, plus the LLM-as-a-judge or agent-as-a-judge</text>
+<text x="92" y="94" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI','Noto Sans',Helvetica,Arial,sans-serif" font-size="15.5" font-weight="400" fill="#c9d1d9" text-anchor="start" class="f" style="animation-delay:0.25s">grading them, with a team&#x27;s own human labels.</text>
+<g class="f" style="animation-delay:0.45s"><rect x="92" y="128" width="252" height="40" rx="8" fill="#0d1117" stroke="#30363d"/></g>
+<text x="110" y="153" font-family="ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,'Liberation Mono',monospace" font-size="14" font-weight="400" fill="#10B981" text-anchor="start" class="f" style="animation-delay:0.45s">$</text>
+<text x="126" y="153" font-family="ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,'Liberation Mono',monospace" font-size="14" font-weight="400" fill="#f0f6fc" text-anchor="start" class="f" style="animation-delay:0.45s">pip install judgekeeper</text>
+<text x="876" y="146" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI','Noto Sans',Helvetica,Arial,sans-serif" font-size="20" font-weight="600" fill="#f0f6fc" text-anchor="end" class="f" style="animation-delay:0.74s">4,600+</text>
+<text x="876" y="165" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI','Noto Sans',Helvetica,Arial,sans-serif" font-size="12" font-weight="400" fill="#8b949e" text-anchor="end" class="f" style="animation-delay:0.74s">tests</text>
+<path d="M764 130 V166" stroke="#30363d" class="f" style="animation-delay:0.74s"/>
+<text x="748" y="146" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI','Noto Sans',Helvetica,Arial,sans-serif" font-size="20" font-weight="600" fill="#f0f6fc" text-anchor="end" class="f" style="animation-delay:0.66s">9</text>
+<text x="748" y="165" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI','Noto Sans',Helvetica,Arial,sans-serif" font-size="12" font-weight="400" fill="#8b949e" text-anchor="end" class="f" style="animation-delay:0.66s">releases</text>
+<path d="M636 130 V166" stroke="#30363d" class="f" style="animation-delay:0.66s"/>
+<text x="620" y="146" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI','Noto Sans',Helvetica,Arial,sans-serif" font-size="20" font-weight="600" fill="#f0f6fc" text-anchor="end" class="f" style="animation-delay:0.58s">376</text>
+<text x="620" y="165" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI','Noto Sans',Helvetica,Arial,sans-serif" font-size="12" font-weight="400" fill="#8b949e" text-anchor="end" class="f" style="animation-delay:0.58s">merged PRs</text>
 </svg>

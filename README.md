@@ -7,7 +7,7 @@
 ## Projects
 
 <p>
-  <a href="https://www.judgekeeper.com"><img src="assets/card-judgekeeper.svg" width="100%" alt="judgekeeper: Checks AI agents and chatbots, plus the LLM-as-a-judge or agent-as-a-judge grading them, with a team&#x27;s own human labels."></a><br>
+  <a href="https://www.judgekeeper.com"><img src="assets/card-judgekeeper.svg" width="100%" alt="judgekeeper: Checks AI agents and chatbots, plus the agent-as-a-judge or LLM-as-a-judge grading them, with a team&#x27;s own human labels."></a><br>
   <a href="https://vidavue-production.up.railway.app"><img src="assets/card-vidavue.svg" width="49.6%" alt="VidaVue: Tracks posture, eye gaze, blinks, facial expression and breaks by webcam, and an AI agent coaches you."></a>
   <a href="https://praxis-production-e334.up.railway.app"><img src="assets/card-praxis.svg" width="49.6%" alt="Praxis: Helps patients do their shoulder, arm and hand exercises at home, with an AI agent coaching by webcam."></a><br>
   <a href="https://hawkai-uncw.vercel.app"><img src="assets/card-hawkai.svg" width="49.6%" alt="HawkAI: An AI search tool that teaches sociology concepts through essays written by past students."></a>
@@ -29,7 +29,7 @@
 <table>
   <tr><td><b>Agents</b></td><td>Claude API, OpenAI API, Strands Agents SDK, MCP, tool calling, RAG, guardrails&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</td></tr>
   <tr><td><b>Orchestration</b></td><td>Agentic loops, multi-agent orchestration, Claude Code</td></tr>
-  <tr><td><b>Evals</b></td><td>LLM-as-a-judge, agent evals, DeepEval, TPR · TNR · kappa, A/B testing</td></tr>
+  <tr><td><b>Evals</b></td><td>Agent evals, agent-as-a-judge, LLM-as-a-judge, DeepEval, TPR · TNR · kappa, A/B testing</td></tr>
   <tr><td><b>Frontend</b></td><td>TypeScript, React, Tailwind, Three.js</td></tr>
   <tr><td><b>Backend</b></td><td>Python, Node.js, FastAPI, PostgreSQL, WebSockets</td></tr>
   <tr><td><b>Vision &amp; ML</b></td><td>OpenCV, MediaPipe, TensorFlow, scikit-learn</td></tr>
